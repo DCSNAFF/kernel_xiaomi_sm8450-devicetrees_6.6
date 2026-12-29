@@ -1,0 +1,1 @@
+# kernel_xiaomi_sm8450-devicetrees_6.6
